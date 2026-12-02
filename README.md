@@ -1,3 +1,17 @@
-서울대학교 기계공학부
+# 안상현 · Sanghyun An
 
-[portfolio](https://github.com/shan1343/robotics-ai-portfolio)
+서울대학교 기계공학부 3학년이고, 로봇 학습을 공부하고 있습니다.
+로봇 동아리 SHAPE에서 휴머노이드 연구와 로봇 교육을 하고, 행사팀장을 맡고 있습니다.
+
+- **[스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop)**<br>
+  스마트폰으로 G1 휴머노이드의 양팔을 움직이는 팀 연구입니다. KRoC 2027에 제1저자로 논문을 제출했습니다.
+- **[SO-101 로봇 학습 실습](https://github.com/shan1343/shape-so101-robot-learning-course)**<br>
+  SHAPE 신입 부원 교육에서 조교로 맡은 로봇팔 강화학습·모방학습 실습 자료입니다.
+- **[Herdr Board](https://github.com/shan1343/herdr-board)**<br>
+  여러 AI 에이전트가 각자 무슨 일을 하고 있는지 보여 주는 터미널 현황판입니다.
+
+다른 로봇 프로젝트와 AI 도구, 교육 활동은 [포트폴리오](https://github.com/shan1343/robotics-ai-portfolio)에 정리했습니다.
+
+## 연락처
+
+[sanghyun1343@snu.ac.kr](mailto:sanghyun1343@snu.ac.kr)
