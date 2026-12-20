@@ -9,8 +9,6 @@
   SHAPE 신입 부원 교육에서 조교로 맡은 로봇팔 강화학습·모방학습 실습 자료입니다.
 - **[Herdr Board](https://github.com/shan1343/herdr-board)**<br>
   여러 AI 에이전트가 각자 무슨 일을 하고 있는지 보여 주는 터미널 현황판입니다.
-- **[Personal AI](https://personal-ai-os-virid-five.vercel.app/)**<br>
-  ChatGPT와 코딩 에이전트에 제 작업 방식과 기록을 알려 주는 지침·문서 세트입니다. 웹에서 이 세트를 받아 최신으로 유지합니다.
 
 다른 로봇 프로젝트와 AI 도구, 교육 활동은 [포트폴리오](https://github.com/shan1343/robotics-ai-portfolio)에 정리했습니다.
 
