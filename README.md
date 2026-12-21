@@ -24,7 +24,7 @@
 
 **AI 도구** · [Agent Workroom](https://github.com/shan1343/agent-workroom) · [Herdr Board](https://github.com/shan1343/herdr-board) · [Academic Loop](https://github.com/shan1343/skills)
 
-다른 로봇 프로젝트와 AI 도구, 교육 활동은 [포트폴리오](https://github.com/shan1343/robotics-ai-portfolio)에 정리했습니다.
+다른 로봇 프로젝트와 AI 도구, 교육 활동은 [포트폴리오](https://github.com/shan1343/robotics-ai-portfolio)에 정리했습니다. [개인 사이트](https://shan1343.github.io)에서도 볼 수 있습니다.
 
 ## 연락처
 
